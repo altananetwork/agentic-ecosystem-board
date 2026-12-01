@@ -10,44 +10,40 @@
     "scanUrl": "https://8004scan.io/agents?chain=56",
     "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
   },
-  "asOf": "2026-11-30T15:35:30.834Z",
+  "asOf": "2026-12-01T22:46:12.015Z",
   "totals": {
-    "agents": 422288,
-    "uniqueOwners": 337475,
-    "walletsWithAssets": 257462,
-    "totalAssetsUsd": 5708514.95,
+    "agents": 422386,
+    "uniqueOwners": 337543,
+    "walletsWithAssets": 257114,
+    "totalAssetsUsd": 5778662.42,
     "byToken": [
       {
         "symbol": "BNB",
-        "amount": 5576.51381,
-        "usd": 3058104.41
+        "amount": 5442.349328,
+        "usd": 3073893.32
       },
       {
         "symbol": "USDT",
-        "amount": 2545818.933033,
-        "usd": 2545818.93
+        "amount": 2584438.550486,
+        "usd": 2584438.55
       },
       {
         "symbol": "USDC",
-        "amount": 104591.613361,
-        "usd": 104591.61
+        "amount": 120330.547953,
+        "usd": 120330.55
       }
     ],
-    "nativePriceUsd": 548.39
+    "nativePriceUsd": 564.81
   },
   "activity": {
     "windowDays": 30,
-    "since": "2026-11-01",
+    "since": "2026-11-02",
     "daysCovered": 30,
-    "activeWallets": 85096,
-    "netFlowUsd": -2043364.7,
-    "volumeUsd": 32226001.97
+    "activeWallets": 84748,
+    "netFlowUsd": -1994671.29,
+    "volumeUsd": 31780409.36
   },
   "registrationsDaily": [
-    {
-      "date": "2026-10-31",
-      "count": 1036
-    },
     {
       "date": "2026-11-01",
       "count": 1564
@@ -166,7 +162,11 @@
     },
     {
       "date": "2026-11-30",
-      "count": 63
+      "count": 92
+    },
+    {
+      "date": "2026-12-01",
+      "count": 69
     }
   ],
   "history": [
@@ -778,23 +778,30 @@
       "totalAssetsUsd": 5708514.95,
       "walletsWithAssets": 257462,
       "netFlowUsd": -106996.31
+    },
+    {
+      "date": "2026-12-01",
+      "agents": 422386,
+      "totalAssetsUsd": 5778662.42,
+      "walletsWithAssets": 257114,
+      "netFlowUsd": -31533.05
     }
   ],
   "topProjects": [
     {
       "project": "EvoEvo",
-      "agents": 162863,
-      "share": 0.3857
+      "agents": 162867,
+      "share": 0.3856
     },
     {
       "project": "Ave.ai",
       "agents": 130814,
-      "share": 0.3098
+      "share": 0.3097
     },
     {
       "project": "TermiX",
-      "agents": 51491,
-      "share": 0.1219
+      "agents": 51516,
+      "share": 0.122
     },
     {
       "project": "Debot",
@@ -823,7 +830,7 @@
     },
     {
       "project": "APM",
-      "agents": 511,
+      "agents": 517,
       "share": 0.0012
     },
     {
@@ -833,8 +840,8 @@
     },
     {
       "project": "Other",
-      "agents": 57457,
-      "share": 0.1361
+      "agents": 57520,
+      "share": 0.1362
     }
   ],
   "methodology": [
@@ -851,28 +858,28 @@
       "name": "The Graph, Agent0 subgraph",
       "url": "https://thegraph.com/explorer/subgraphs/D6aWqowLkWqBgcqmpNKXuNikPkob24ADXCciiP8Hvn1K",
       "detail": "subgraph D6aW…vn1K, registry 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
-      "asOf": "2026-11-30T15:34:19.190Z",
-      "value": 422288
+      "asOf": "2026-12-01T22:44:16.977Z",
+      "value": 422386
     },
     "crossCheck": {
       "name": "8004scan",
       "url": "https://8004scan.io/agents?chain=56",
       "detail": "chain id 56",
-      "asOf": "2026-11-30T15:34:19.190Z",
-      "value": 389013
+      "asOf": "2026-12-01T22:44:16.977Z",
+      "value": 389095
     },
     "holdings": {
       "name": "On-chain via Multicall3",
       "url": "https://bscscan.com/address/0xcA11bde05977b3631167028862bE2a173976CA11",
-      "detail": "RPC bsc-rpc.publicnode.com, 337,475 wallets, BNB, USDT, USDC",
-      "asOf": "2026-11-30T15:35:30.746Z"
+      "detail": "RPC bsc-rpc.publicnode.com, 337,543 wallets, BNB, USDT, USDC",
+      "asOf": "2026-12-01T22:46:11.935Z"
     },
     "prices": {
       "name": "Binance spot",
       "url": "https://www.binance.com/en/trade/BNB_USDT",
       "detail": "BNBUSDT",
-      "asOf": "2026-11-30T15:35:30.746Z",
-      "value": 548.39
+      "asOf": "2026-12-01T22:46:11.935Z",
+      "value": 564.81
     }
   }
 }
