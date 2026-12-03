@@ -10,48 +10,40 @@
     "scanUrl": "https://8004scan.io/agents?chain=56",
     "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
   },
-  "asOf": "2026-12-01T22:46:12.015Z",
+  "asOf": "2026-12-03T03:55:18.156Z",
   "totals": {
-    "agents": 422386,
-    "uniqueOwners": 337543,
-    "walletsWithAssets": 257114,
-    "totalAssetsUsd": 5778662.42,
+    "agents": 422429,
+    "uniqueOwners": 337574,
+    "walletsWithAssets": 257118,
+    "totalAssetsUsd": 5769405.55,
     "byToken": [
       {
         "symbol": "BNB",
-        "amount": 5442.349328,
-        "usd": 3073893.32
+        "amount": 5492.051676,
+        "usd": 3088729.86
       },
       {
         "symbol": "USDT",
-        "amount": 2584438.550486,
-        "usd": 2584438.55
+        "amount": 2568352.206961,
+        "usd": 2568352.21
       },
       {
         "symbol": "USDC",
-        "amount": 120330.547953,
-        "usd": 120330.55
+        "amount": 112323.484405,
+        "usd": 112323.48
       }
     ],
-    "nativePriceUsd": 564.81
+    "nativePriceUsd": 562.4
   },
   "activity": {
     "windowDays": 30,
-    "since": "2026-11-02",
-    "daysCovered": 30,
-    "activeWallets": 84748,
-    "netFlowUsd": -1994671.29,
-    "volumeUsd": 31780409.36
+    "since": "2026-11-04",
+    "daysCovered": 29,
+    "activeWallets": 81664,
+    "netFlowUsd": -1980627.7,
+    "volumeUsd": 30078708.27
   },
   "registrationsDaily": [
-    {
-      "date": "2026-11-01",
-      "count": 1564
-    },
-    {
-      "date": "2026-11-02",
-      "count": 1675
-    },
     {
       "date": "2026-11-03",
       "count": 1448
@@ -167,6 +159,14 @@
     {
       "date": "2026-12-01",
       "count": 69
+    },
+    {
+      "date": "2026-12-02",
+      "count": 39
+    },
+    {
+      "date": "2026-12-03",
+      "count": 4
     }
   ],
   "history": [
@@ -785,13 +785,20 @@
       "totalAssetsUsd": 5778662.42,
       "walletsWithAssets": 257114,
       "netFlowUsd": -31533.05
+    },
+    {
+      "date": "2026-12-03",
+      "agents": 422429,
+      "totalAssetsUsd": 5769405.55,
+      "walletsWithAssets": 257118,
+      "netFlowUsd": -5909.22
     }
   ],
   "topProjects": [
     {
       "project": "EvoEvo",
       "agents": 162867,
-      "share": 0.3856
+      "share": 0.3855
     },
     {
       "project": "Ave.ai",
@@ -830,7 +837,7 @@
     },
     {
       "project": "APM",
-      "agents": 517,
+      "agents": 522,
       "share": 0.0012
     },
     {
@@ -840,8 +847,8 @@
     },
     {
       "project": "Other",
-      "agents": 57520,
-      "share": 0.1362
+      "agents": 57558,
+      "share": 0.1363
     }
   ],
   "methodology": [
@@ -858,28 +865,28 @@
       "name": "The Graph, Agent0 subgraph",
       "url": "https://thegraph.com/explorer/subgraphs/D6aWqowLkWqBgcqmpNKXuNikPkob24ADXCciiP8Hvn1K",
       "detail": "subgraph D6aW…vn1K, registry 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
-      "asOf": "2026-12-01T22:44:16.977Z",
-      "value": 422386
+      "asOf": "2026-12-03T03:53:40.791Z",
+      "value": 422429
     },
     "crossCheck": {
       "name": "8004scan",
       "url": "https://8004scan.io/agents?chain=56",
       "detail": "chain id 56",
-      "asOf": "2026-12-01T22:44:16.977Z",
-      "value": 389095
+      "asOf": "2026-12-03T03:53:40.791Z",
+      "value": 389136
     },
     "holdings": {
       "name": "On-chain via Multicall3",
       "url": "https://bscscan.com/address/0xcA11bde05977b3631167028862bE2a173976CA11",
-      "detail": "RPC bsc-rpc.publicnode.com, 337,543 wallets, BNB, USDT, USDC",
-      "asOf": "2026-12-01T22:46:11.935Z"
+      "detail": "RPC bsc-rpc.publicnode.com, 337,574 wallets, BNB, USDT, USDC",
+      "asOf": "2026-12-03T03:55:18.052Z"
     },
     "prices": {
       "name": "Binance spot",
       "url": "https://www.binance.com/en/trade/BNB_USDT",
       "detail": "BNBUSDT",
-      "asOf": "2026-12-01T22:46:11.935Z",
-      "value": 564.81
+      "asOf": "2026-12-03T03:55:18.052Z",
+      "value": 562.4
     }
   }
 }
