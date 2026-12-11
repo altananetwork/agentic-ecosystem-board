@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "agents": 422830,
+  "uniqueOwners": 337892,
+  "walletsWithAssets": 255983,
+  "totalAssetsUsd": 4633578.12,
+  "byToken": [
+    {
+      "symbol": "BNB",
+      "amount": 5266.788095,
+      "usd": 2332555.11
+    },
+    {
+      "symbol": "USDT",
+      "amount": 2135913.856359,
+      "usd": 2135913.86
+    },
+    {
+      "symbol": "USDC",
+      "amount": 165109.150358,
+      "usd": 165109.15
+    }
+  ],
+  "nativePriceUsd": 442.88,
+  "netFlowUsd": -12282.49,
+  "changedWallets": 21748,
+  "grossFlowUsd": 539301.81,
+  "registrations": 24
+}

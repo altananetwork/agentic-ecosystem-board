@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T19:47:10.456Z",
+  "generatedAt": "2026-12-11T20:59:58.718Z",
   "chains": [
     {
       "slug": "bnb",
@@ -8,10 +8,10 @@
       "shortName": "BNB",
       "chainId": 56,
       "color": "#f0b90b",
-      "asOf": "2026-12-10T19:47:10.456Z",
-      "agents": 422804,
-      "uniqueOwners": 337874,
-      "totalAssetsUsd": 4644999.76
+      "asOf": "2026-12-11T20:59:58.718Z",
+      "agents": 422830,
+      "uniqueOwners": 337892,
+      "totalAssetsUsd": 4633578.12
     }
   ]
 }
