@@ -10,44 +10,40 @@
     "scanUrl": "https://8004scan.io/agents?chain=56",
     "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
   },
-  "asOf": "2026-12-11T20:59:58.718Z",
+  "asOf": "2026-12-12T19:45:58.423Z",
   "totals": {
-    "agents": 422830,
-    "uniqueOwners": 337892,
-    "walletsWithAssets": 255983,
-    "totalAssetsUsd": 4633578.12,
+    "agents": 423370,
+    "uniqueOwners": 338429,
+    "walletsWithAssets": 256534,
+    "totalAssetsUsd": 4452891.1,
     "byToken": [
       {
         "symbol": "BNB",
-        "amount": 5266.788095,
-        "usd": 2332555.11
+        "amount": 4942.15811,
+        "usd": 2221796.6
       },
       {
         "symbol": "USDT",
-        "amount": 2135913.856359,
-        "usd": 2135913.86
+        "amount": 2070437.987238,
+        "usd": 2070437.99
       },
       {
         "symbol": "USDC",
-        "amount": 165109.150358,
-        "usd": 165109.15
+        "amount": 160656.512171,
+        "usd": 160656.51
       }
     ],
-    "nativePriceUsd": 442.88
+    "nativePriceUsd": 449.56
   },
   "activity": {
     "windowDays": 30,
-    "since": "2026-11-12",
+    "since": "2026-11-13",
     "daysCovered": 26,
-    "activeWallets": 77891,
-    "netFlowUsd": -2315040.75,
-    "volumeUsd": 24937129.33
+    "activeWallets": 77516,
+    "netFlowUsd": -1203775.83,
+    "volumeUsd": 23552929.79
   },
   "registrationsDaily": [
-    {
-      "date": "2026-11-11",
-      "count": 3165
-    },
     {
       "date": "2026-11-12",
       "count": 861
@@ -167,6 +163,10 @@
     {
       "date": "2026-12-11",
       "count": 24
+    },
+    {
+      "date": "2026-12-12",
+      "count": 540
     }
   ],
   "history": [
@@ -827,23 +827,30 @@
       "totalAssetsUsd": 4633578.12,
       "walletsWithAssets": 255983,
       "netFlowUsd": -12282.49
+    },
+    {
+      "date": "2026-12-12",
+      "agents": 423370,
+      "totalAssetsUsd": 4452891.1,
+      "walletsWithAssets": 256534,
+      "netFlowUsd": -218939.22
     }
   ],
   "topProjects": [
     {
       "project": "EvoEvo",
-      "agents": 162873,
-      "share": 0.3852
+      "agents": 162880,
+      "share": 0.3847
     },
     {
       "project": "Ave.ai",
       "agents": 130814,
-      "share": 0.3094
+      "share": 0.309
     },
     {
       "project": "TermiX",
       "agents": 51551,
-      "share": 0.1219
+      "share": 0.1218
     },
     {
       "project": "Debot",
@@ -872,7 +879,7 @@
     },
     {
       "project": "APM",
-      "agents": 556,
+      "agents": 559,
       "share": 0.0013
     },
     {
@@ -882,8 +889,8 @@
     },
     {
       "project": "Other",
-      "agents": 57884,
-      "share": 0.1369
+      "agents": 58414,
+      "share": 0.138
     }
   ],
   "methodology": [
@@ -900,28 +907,28 @@
       "name": "The Graph, Agent0 subgraph",
       "url": "https://thegraph.com/explorer/subgraphs/D6aWqowLkWqBgcqmpNKXuNikPkob24ADXCciiP8Hvn1K",
       "detail": "subgraph D6aW…vn1K, registry 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
-      "asOf": "2026-12-11T20:58:13.108Z",
-      "value": 422830
+      "asOf": "2026-12-12T19:44:12.366Z",
+      "value": 423370
     },
     "crossCheck": {
       "name": "8004scan",
       "url": "https://8004scan.io/agents?chain=56",
       "detail": "chain id 56",
-      "asOf": "2026-12-11T20:58:13.108Z",
-      "value": 390052
+      "asOf": "2026-12-12T19:44:12.366Z",
+      "value": 391123
     },
     "holdings": {
       "name": "On-chain via Multicall3",
       "url": "https://bscscan.com/address/0xcA11bde05977b3631167028862bE2a173976CA11",
-      "detail": "RPC bsc-rpc.publicnode.com, 337,892 wallets, BNB, USDT, USDC",
-      "asOf": "2026-12-11T20:59:58.638Z"
+      "detail": "RPC bsc-rpc.publicnode.com, 338,429 wallets, BNB, USDT, USDC",
+      "asOf": "2026-12-12T19:45:58.313Z"
     },
     "prices": {
       "name": "Binance spot",
       "url": "https://www.binance.com/en/trade/BNB_USDT",
       "detail": "BNBUSDT",
-      "asOf": "2026-12-11T20:59:58.638Z",
-      "value": 442.88
+      "asOf": "2026-12-12T19:45:58.313Z",
+      "value": 449.56
     }
   }
 }
