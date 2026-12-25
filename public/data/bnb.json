@@ -10,44 +10,40 @@
     "scanUrl": "https://8004scan.io/agents?chain=56",
     "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
   },
-  "asOf": "2026-12-24T11:36:40.060Z",
+  "asOf": "2026-12-25T11:36:43.790Z",
   "totals": {
-    "agents": 425591,
-    "uniqueOwners": 340538,
-    "walletsWithAssets": 258356,
-    "totalAssetsUsd": 4610671.7,
+    "agents": 426089,
+    "uniqueOwners": 340577,
+    "walletsWithAssets": 258377,
+    "totalAssetsUsd": 4619441.03,
     "byToken": [
       {
         "symbol": "BNB",
-        "amount": 5180.159978,
-        "usd": 2389504.19
+        "amount": 5061.21989,
+        "usd": 2382771.71
       },
       {
         "symbol": "USDT",
-        "amount": 2126284.12894,
-        "usd": 2126284.13
+        "amount": 2143580.892806,
+        "usd": 2143580.89
       },
       {
         "symbol": "USDC",
-        "amount": 94883.38118,
-        "usd": 94883.38
+        "amount": 93088.428843,
+        "usd": 93088.43
       }
     ],
-    "nativePriceUsd": 461.28
+    "nativePriceUsd": 470.79
   },
   "activity": {
     "windowDays": 30,
-    "since": "2026-11-25",
+    "since": "2026-11-26",
     "daysCovered": 25,
-    "activeWallets": 75816,
-    "netFlowUsd": -983833.24,
-    "volumeUsd": 18734943.49
+    "activeWallets": 75708,
+    "netFlowUsd": -970616.24,
+    "volumeUsd": 18675563.48
   },
   "registrationsDaily": [
-    {
-      "date": "2026-11-24",
-      "count": 251
-    },
     {
       "date": "2026-11-25",
       "count": 138
@@ -166,7 +162,11 @@
     },
     {
       "date": "2026-12-24",
-      "count": 32
+      "count": 54
+    },
+    {
+      "date": "2026-12-25",
+      "count": 476
     }
   ],
   "history": [
@@ -911,28 +911,35 @@
       "totalAssetsUsd": 4610671.7,
       "walletsWithAssets": 258356,
       "netFlowUsd": -3778.61
+    },
+    {
+      "date": "2026-12-25",
+      "agents": 426089,
+      "totalAssetsUsd": 4619441.03,
+      "walletsWithAssets": 258377,
+      "netFlowUsd": -42451.25
     }
   ],
   "topProjects": [
     {
       "project": "EvoEvo",
-      "agents": 162890,
-      "share": 0.3827
+      "agents": 162899,
+      "share": 0.3823
     },
     {
       "project": "Ave.ai",
       "agents": 130814,
-      "share": 0.3074
+      "share": 0.307
     },
     {
       "project": "TermiX",
       "agents": 51551,
-      "share": 0.1211
+      "share": 0.121
     },
     {
       "project": "Debot",
       "agents": 9684,
-      "share": 0.0228
+      "share": 0.0227
     },
     {
       "project": "QuackAI",
@@ -951,7 +958,7 @@
     },
     {
       "project": "APM",
-      "agents": 628,
+      "agents": 631,
       "share": 0.0015
     },
     {
@@ -966,8 +973,8 @@
     },
     {
       "project": "Other",
-      "agents": 60556,
-      "share": 0.1423
+      "agents": 61042,
+      "share": 0.1433
     }
   ],
   "methodology": [
@@ -984,28 +991,28 @@
       "name": "The Graph, Agent0 subgraph",
       "url": "https://thegraph.com/explorer/subgraphs/D6aWqowLkWqBgcqmpNKXuNikPkob24ADXCciiP8Hvn1K",
       "detail": "subgraph D6aW…vn1K, registry 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
-      "asOf": "2026-12-24T11:35:24.139Z",
-      "value": 425591
+      "asOf": "2026-12-25T11:35:44.117Z",
+      "value": 426089
     },
     "crossCheck": {
       "name": "8004scan",
       "url": "https://8004scan.io/agents?chain=56",
       "detail": "chain id 56",
-      "asOf": "2026-12-24T11:35:24.139Z",
-      "value": 399738
+      "asOf": "2026-12-25T11:35:44.117Z",
+      "value": 400787
     },
     "holdings": {
       "name": "On-chain via Multicall3",
       "url": "https://bscscan.com/address/0xcA11bde05977b3631167028862bE2a173976CA11",
-      "detail": "RPC bsc-rpc.publicnode.com, 340,538 wallets, BNB, USDT, USDC",
-      "asOf": "2026-12-24T11:36:40.005Z"
+      "detail": "RPC bsc-rpc.publicnode.com, 340,577 wallets, BNB, USDT, USDC",
+      "asOf": "2026-12-25T11:36:43.509Z"
     },
     "prices": {
       "name": "Binance spot",
       "url": "https://www.binance.com/en/trade/BNB_USDT",
       "detail": "BNBUSDT",
-      "asOf": "2026-12-24T11:36:40.005Z",
-      "value": 461.28
+      "asOf": "2026-12-25T11:36:43.509Z",
+      "value": 470.79
     }
   }
 }
