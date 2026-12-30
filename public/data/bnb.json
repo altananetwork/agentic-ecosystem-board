@@ -10,44 +10,40 @@
     "scanUrl": "https://8004scan.io/agents?chain=56",
     "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
   },
-  "asOf": "2026-12-29T12:41:36.745Z",
+  "asOf": "2026-12-30T11:58:18.028Z",
   "totals": {
-    "agents": 426181,
-    "uniqueOwners": 340637,
-    "walletsWithAssets": 258252,
-    "totalAssetsUsd": 4394020.1,
+    "agents": 426225,
+    "uniqueOwners": 340674,
+    "walletsWithAssets": 258274,
+    "totalAssetsUsd": 4436792.4,
     "byToken": [
       {
         "symbol": "BNB",
-        "amount": 4966.318403,
-        "usd": 2281675.66
+        "amount": 5027.199346,
+        "usd": 2317438.35
       },
       {
         "symbol": "USDT",
-        "amount": 2022117.347081,
-        "usd": 2022117.35
+        "amount": 2021809.111174,
+        "usd": 2021809.11
       },
       {
         "symbol": "USDC",
-        "amount": 90227.084893,
-        "usd": 90227.08
+        "amount": 97544.934417,
+        "usd": 97544.93
       }
     ],
-    "nativePriceUsd": 459.43
+    "nativePriceUsd": 460.98
   },
   "activity": {
     "windowDays": 30,
-    "since": "2026-11-30",
+    "since": "2026-12-01",
     "daysCovered": 25,
-    "activeWallets": 74204,
-    "netFlowUsd": -1022946.2,
-    "volumeUsd": 17990198.28
+    "activeWallets": 73438,
+    "netFlowUsd": -890618.03,
+    "volumeUsd": 17686805.44
   },
   "registrationsDaily": [
-    {
-      "date": "2026-11-29",
-      "count": 104
-    },
     {
       "date": "2026-11-30",
       "count": 92
@@ -166,7 +162,11 @@
     },
     {
       "date": "2026-12-29",
-      "count": 11
+      "count": 30
+    },
+    {
+      "date": "2026-12-30",
+      "count": 25
     }
   ],
   "history": [
@@ -946,6 +946,13 @@
       "totalAssetsUsd": 4394020.1,
       "walletsWithAssets": 258252,
       "netFlowUsd": -12363.72
+    },
+    {
+      "date": "2026-12-30",
+      "agents": 426225,
+      "totalAssetsUsd": 4436792.4,
+      "walletsWithAssets": 258274,
+      "netFlowUsd": 25331.86
     }
   ],
   "topProjects": [
@@ -962,7 +969,7 @@
     {
       "project": "TermiX",
       "agents": 51551,
-      "share": 0.121
+      "share": 0.1209
     },
     {
       "project": "Debot",
@@ -980,13 +987,13 @@
       "share": 0.0026
     },
     {
-      "project": "Build4",
-      "agents": 647,
+      "project": "APM",
+      "agents": 656,
       "share": 0.0015
     },
     {
-      "project": "APM",
-      "agents": 643,
+      "project": "Build4",
+      "agents": 647,
       "share": 0.0015
     },
     {
@@ -1001,8 +1008,8 @@
     },
     {
       "project": "Other",
-      "agents": 61121,
-      "share": 0.1434
+      "agents": 61152,
+      "share": 0.1435
     }
   ],
   "methodology": [
@@ -1019,28 +1026,28 @@
       "name": "The Graph, Agent0 subgraph",
       "url": "https://thegraph.com/explorer/subgraphs/D6aWqowLkWqBgcqmpNKXuNikPkob24ADXCciiP8Hvn1K",
       "detail": "subgraph D6aW…vn1K, registry 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
-      "asOf": "2026-12-29T12:39:47.602Z",
-      "value": 426181
+      "asOf": "2026-12-30T11:56:31.375Z",
+      "value": 426225
     },
     "crossCheck": {
       "name": "8004scan",
       "url": "https://8004scan.io/agents?chain=56",
       "detail": "chain id 56",
-      "asOf": "2026-12-29T12:39:47.602Z",
-      "value": 403113
+      "asOf": "2026-12-30T11:56:31.375Z",
+      "value": 403697
     },
     "holdings": {
       "name": "On-chain via Multicall3",
       "url": "https://bscscan.com/address/0xcA11bde05977b3631167028862bE2a173976CA11",
-      "detail": "RPC bsc-rpc.publicnode.com, 340,637 wallets, BNB, USDT, USDC",
-      "asOf": "2026-12-29T12:41:36.640Z"
+      "detail": "RPC bsc-rpc.publicnode.com, 340,674 wallets, BNB, USDT, USDC",
+      "asOf": "2026-12-30T11:58:17.929Z"
     },
     "prices": {
       "name": "Binance spot",
       "url": "https://www.binance.com/en/trade/BNB_USDT",
       "detail": "BNBUSDT",
-      "asOf": "2026-12-29T12:41:36.640Z",
-      "value": 459.43
+      "asOf": "2026-12-30T11:58:17.929Z",
+      "value": 460.98
     }
   }
 }
